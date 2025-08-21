@@ -1,0 +1,54 @@
+body {
+    text-align: center;
+    font-family: 'Comic Sans MS', Arial, sans-serif;
+    background-color: #ffe6f0;
+    margin: 50px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    font-size: 48px;
+    color: #ff3399;
+}
+
+#buttonsContainer {
+    margin: 20px;
+}
+
+button.heartButton {
+    font-size: 24px;
+    padding: 12px 25px;
+    cursor: pointer;
+    background-color: pink;
+    border: none;
+    border-radius: 12px;
+    margin: 5px;
+}
+
+#gifContainer img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 12px;
+}
+
+#loveMessage {
+    font-size: 26px;
+    color: #00b5a5;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Corazones animados */
+.heart {
+    position: absolute;
+    font-size: 24px;
+    color: rgb(255, 3, 108);
+    animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+    0% {opacity: 1; transform: translateY(0) rotate(0deg);}
+    100% {opacity: 0; transform: translateY(-400px) rotate(360deg);}
+}
+
